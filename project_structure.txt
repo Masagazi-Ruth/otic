@@ -1,0 +1,10 @@
+Proposed project structure for your requirements:
+
+otic/
+├── otic-rag-bot/            # Existing backend logic (to be refactored as a module)
+├── backend/                 # FastAPI backend
+│   └── main.py              # FastAPI entry point
+├── frontend/                # React frontend dashboard
+│   └── (React app files)
+├── streamlit_app/           # Streamlit app for quick demo/testing
+│   └── app.py
